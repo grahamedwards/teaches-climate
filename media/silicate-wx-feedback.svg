@@ -27,15 +27,15 @@
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#505050"
      inkscape:document-units="mm"
-     inkscape:zoom="3.7154847"
-     inkscape:cx="105.10069"
-     inkscape:cy="286.50367"
+     inkscape:zoom="1.9254874"
+     inkscape:cx="208.77831"
+     inkscape:cy="117.63256"
      inkscape:window-width="1464"
      inkscape:window-height="884"
      inkscape:window-x="0"
-     inkscape:window-y="38"
+     inkscape:window-y="33"
      inkscape:window-maximized="0"
-     inkscape:current-layer="layer1" />
+     inkscape:current-layer="layer2" />
   <defs
      id="defs1">
     <pattern
@@ -43,7 +43,7 @@
        xlink:href="#pattern190"
        preserveAspectRatio="xMidYMid"
        id="pattern191"
-       patternTransform="matrix(0.26458334,0,0,0.26458333,55.153973,9.1668014)" />
+       patternTransform="matrix(0.24220969,0,0,0.24220967,57.003397,10.199441)" />
     <marker
        style="overflow:visible"
        id="ArrowWideRounded"
@@ -98,607 +98,532 @@
       <g
          id="g74"
          transform="translate(-1.6,55.724998)">
-		<rect
-   x="1.6"
-   y="-55.724998"
-   style="fill:none"
-   width="54.125"
-   height="54.125"
-   id="rect1-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-51.974998"
-   x2="55.724998"
-   y2="-51.974998"
-   id="line1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-47.799999"
-   x2="55.724998"
-   y2="-47.799999"
-   id="line2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-43.612"
-   x2="55.724998"
-   y2="-43.612"
-   id="line3" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-14"
-   x2="55.786999"
-   y2="-14"
-   id="line4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-10.225"
-   x2="55.724998"
-   y2="-10.225"
-   id="line5" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-39.594002"
-   x2="55.724998"
-   y2="-39.594002"
-   id="line6" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-36.312"
-   x2="55.724998"
-   y2="-36.312"
-   id="line7" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-32.887001"
-   x2="55.724998"
-   y2="-32.887001"
-   id="line8" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-28.837"
-   x2="55.724998"
-   y2="-28.837"
-   id="line9" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-25.037001"
-   x2="55.724998"
-   y2="-25.037001"
-   id="line10" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-20.837"
-   x2="55.786999"
-   y2="-20.837"
-   id="line11" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-17.612"
-   x2="55.724998"
-   y2="-17.612"
-   id="line12" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-2.437"
-   x2="55.724998"
-   y2="-2.437"
-   id="line13" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="7.5250001"
-   y1="-55.724998"
-   x2="7.5250001"
-   y2="-51.974998"
-   id="line14" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="20.275"
-   y1="-55.724998"
-   x2="20.275"
-   y2="-51.974998"
-   id="line15" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.775002"
-   y1="-55.724998"
-   x2="33.775002"
-   y2="-51.974998"
-   id="line16" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="48.150002"
-   y1="-55.724998"
-   x2="48.150002"
-   y2="-51.974998"
-   id="line17" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="7.5250001"
-   y1="-2.45"
-   x2="7.5250001"
-   y2="-1.6"
-   id="line18" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="20.275"
-   y1="-2.45"
-   x2="20.275"
-   y2="-1.6"
-   id="line19" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.775002"
-   y1="-2.45"
-   x2="33.775002"
-   y2="-1.6"
-   id="line20" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="48.150002"
-   y1="-2.45"
-   x2="48.150002"
-   y2="-1.6"
-   id="line21" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="14.2"
-   y1="-52.036999"
-   x2="14.2"
-   y2="-47.812"
-   id="line22" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="29.075001"
-   y1="-52.036999"
-   x2="29.075001"
-   y2="-47.812"
-   id="line23" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="42.700001"
-   y1="-52.036999"
-   x2="42.700001"
-   y2="-47.812"
-   id="line24" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="55.525002"
-   y1="-52.036999"
-   x2="55.525002"
-   y2="-47.812"
-   id="line25" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="8.6370001"
-   y1="-47.674999"
-   x2="8.6370001"
-   y2="-43.625"
-   id="line26" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="21.888"
-   y1="-47.674999"
-   x2="21.888"
-   y2="-43.625"
-   id="line27" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="35.450001"
-   y1="-47.674999"
-   x2="35.450001"
-   y2="-43.625"
-   id="line28" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="50.388"
-   y1="-47.674999"
-   x2="50.388"
-   y2="-43.625"
-   id="line29" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="41.763"
-   y1="-43.625"
-   x2="41.763"
-   y2="-39.625"
-   id="line30" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="28.388"
-   y1="-43.625"
-   x2="28.388"
-   y2="-39.625"
-   id="line31" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="13.512"
-   y1="-43.625"
-   x2="13.512"
-   y2="-39.625"
-   id="line32" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="55.013"
-   y1="-43.625"
-   x2="55.013"
-   y2="-39.625"
-   id="line33" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="48.150002"
-   y1="-39.625"
-   x2="48.150002"
-   y2="-36.325001"
-   id="line34" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.525002"
-   y1="-39.625"
-   x2="33.525002"
-   y2="-36.325001"
-   id="line35" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="20.275"
-   y1="-39.625"
-   x2="20.275"
-   y2="-36.325001"
-   id="line36" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="7.5250001"
-   y1="-39.625"
-   x2="7.5250001"
-   y2="-36.325001"
-   id="line37" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="14.075"
-   y1="-36.325001"
-   x2="14.075"
-   y2="-32.900002"
-   id="line38" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="29.075001"
-   y1="-36.325001"
-   x2="29.075001"
-   y2="-32.900002"
-   id="line39" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="42.825001"
-   y1="-36.325001"
-   x2="42.825001"
-   y2="-32.900002"
-   id="line40" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="55.575001"
-   y1="-36.325001"
-   x2="55.575001"
-   y2="-32.900002"
-   id="line41" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="8.2620001"
-   y1="-32.900002"
-   x2="8.2620001"
-   y2="-28.85"
-   id="line42" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="21.763"
-   y1="-32.900002"
-   x2="21.763"
-   y2="-28.85"
-   id="line43" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="35.388"
-   y1="-32.900002"
-   x2="35.388"
-   y2="-28.85"
-   id="line44" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="50.263"
-   y1="-32.900002"
-   x2="50.263"
-   y2="-28.85"
-   id="line45" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="41.638"
-   y1="-28.787001"
-   x2="41.638"
-   y2="-25.049999"
-   id="line46" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="28.313"
-   y1="-28.787001"
-   x2="28.313"
-   y2="-25.049999"
-   id="line47" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="13.313"
-   y1="-28.787001"
-   x2="13.313"
-   y2="-25.049999"
-   id="line48" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="54.867001"
-   y1="-28.787001"
-   x2="54.867001"
-   y2="-25.049999"
-   id="line49" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="7.125"
-   y1="-24.987"
-   x2="7.125"
-   y2="-20.85"
-   id="line50" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="20.125"
-   y1="-24.987"
-   x2="20.125"
-   y2="-20.85"
-   id="line51" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.75"
-   y1="-24.987"
-   x2="33.75"
-   y2="-20.85"
-   id="line52" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="48"
-   y1="-24.987"
-   x2="48"
-   y2="-20.85"
-   id="line53" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="43.799999"
-   y1="-20.787001"
-   x2="43.799999"
-   y2="-17.625"
-   id="line54" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="29.65"
-   y1="-20.787001"
-   x2="29.65"
-   y2="-17.625"
-   id="line55" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="14.525"
-   y1="-20.787001"
-   x2="14.525"
-   y2="-17.625"
-   id="line56" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="2.108"
-   y1="-20.787001"
-   x2="2.108"
-   y2="-17.625"
-   id="line57" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="8.4829998"
-   y1="-17.562"
-   x2="8.4829998"
-   y2="-14"
-   id="line58" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="21.733"
-   y1="-17.562"
-   x2="21.733"
-   y2="-14"
-   id="line59" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="35.358002"
-   y1="-17.562"
-   x2="35.358002"
-   y2="-14"
-   id="line60" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="50.233002"
-   y1="-17.562"
-   x2="50.233002"
-   y2="-14"
-   id="line61" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="41.882999"
-   y1="-13.95"
-   x2="41.882999"
-   y2="-10.187"
-   id="line62" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="28.007999"
-   y1="-13.95"
-   x2="28.007999"
-   y2="-10.187"
-   id="line63" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="13.458"
-   y1="-13.95"
-   x2="13.458"
-   y2="-10.187"
-   id="line64" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="55.333"
-   y1="-13.95"
-   x2="55.333"
-   y2="-10.187"
-   id="line65" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-5.8119998"
-   x2="55.724998"
-   y2="-5.8119998"
-   id="line66" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="11.896"
-   y1="-5.8379998"
-   x2="11.896"
-   y2="-2.375"
-   id="line67" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="26.333"
-   y1="-5.8379998"
-   x2="26.333"
-   y2="-2.375"
-   id="line68" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="39.958"
-   y1="-5.8379998"
-   x2="39.958"
-   y2="-2.375"
-   id="line69" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="53.333"
-   y1="-5.8379998"
-   x2="53.333"
-   y2="-2.375"
-   id="line70" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="6.171"
-   y1="-10.187"
-   x2="6.171"
-   y2="-5.8379998"
-   id="line71" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="19.171"
-   y1="-10.187"
-   x2="19.171"
-   y2="-5.8379998"
-   id="line72" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.171001"
-   y1="-10.187"
-   x2="33.171001"
-   y2="-5.8379998"
-   id="line73" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="47.733002"
-   y1="-10.187"
-   x2="47.733002"
-   y2="-5.8379998"
-   id="line74" />
-
-	</g>
+        <rect
+           x="1.6"
+           y="-55.724998"
+           style="fill:none"
+           width="54.125"
+           height="54.125"
+           id="rect1-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-51.974998"
+           x2="55.724998"
+           y2="-51.974998"
+           id="line1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-47.799999"
+           x2="55.724998"
+           y2="-47.799999"
+           id="line2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-43.612"
+           x2="55.724998"
+           y2="-43.612"
+           id="line3" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-14"
+           x2="55.786999"
+           y2="-14"
+           id="line4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-10.225"
+           x2="55.724998"
+           y2="-10.225"
+           id="line5" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-39.594002"
+           x2="55.724998"
+           y2="-39.594002"
+           id="line6" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-36.312"
+           x2="55.724998"
+           y2="-36.312"
+           id="line7" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-32.887001"
+           x2="55.724998"
+           y2="-32.887001"
+           id="line8" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-28.837"
+           x2="55.724998"
+           y2="-28.837"
+           id="line9" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-25.037001"
+           x2="55.724998"
+           y2="-25.037001"
+           id="line10" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-20.837"
+           x2="55.786999"
+           y2="-20.837"
+           id="line11" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-17.612"
+           x2="55.724998"
+           y2="-17.612"
+           id="line12" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-2.437"
+           x2="55.724998"
+           y2="-2.437"
+           id="line13" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="7.5250001"
+           y1="-55.724998"
+           x2="7.5250001"
+           y2="-51.974998"
+           id="line14" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="20.275"
+           y1="-55.724998"
+           x2="20.275"
+           y2="-51.974998"
+           id="line15" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.775002"
+           y1="-55.724998"
+           x2="33.775002"
+           y2="-51.974998"
+           id="line16" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="48.150002"
+           y1="-55.724998"
+           x2="48.150002"
+           y2="-51.974998"
+           id="line17" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="7.5250001"
+           y1="-2.45"
+           x2="7.5250001"
+           y2="-1.6"
+           id="line18" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="20.275"
+           y1="-2.45"
+           x2="20.275"
+           y2="-1.6"
+           id="line19" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.775002"
+           y1="-2.45"
+           x2="33.775002"
+           y2="-1.6"
+           id="line20" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="48.150002"
+           y1="-2.45"
+           x2="48.150002"
+           y2="-1.6"
+           id="line21" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="14.2"
+           y1="-52.036999"
+           x2="14.2"
+           y2="-47.812"
+           id="line22" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="29.075001"
+           y1="-52.036999"
+           x2="29.075001"
+           y2="-47.812"
+           id="line23" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="42.700001"
+           y1="-52.036999"
+           x2="42.700001"
+           y2="-47.812"
+           id="line24" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="55.525002"
+           y1="-52.036999"
+           x2="55.525002"
+           y2="-47.812"
+           id="line25" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="8.6370001"
+           y1="-47.674999"
+           x2="8.6370001"
+           y2="-43.625"
+           id="line26" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="21.888"
+           y1="-47.674999"
+           x2="21.888"
+           y2="-43.625"
+           id="line27" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="35.450001"
+           y1="-47.674999"
+           x2="35.450001"
+           y2="-43.625"
+           id="line28" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="50.388"
+           y1="-47.674999"
+           x2="50.388"
+           y2="-43.625"
+           id="line29" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="41.763"
+           y1="-43.625"
+           x2="41.763"
+           y2="-39.625"
+           id="line30" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="28.388"
+           y1="-43.625"
+           x2="28.388"
+           y2="-39.625"
+           id="line31" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="13.512"
+           y1="-43.625"
+           x2="13.512"
+           y2="-39.625"
+           id="line32" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="55.013"
+           y1="-43.625"
+           x2="55.013"
+           y2="-39.625"
+           id="line33" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="48.150002"
+           y1="-39.625"
+           x2="48.150002"
+           y2="-36.325001"
+           id="line34" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.525002"
+           y1="-39.625"
+           x2="33.525002"
+           y2="-36.325001"
+           id="line35" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="20.275"
+           y1="-39.625"
+           x2="20.275"
+           y2="-36.325001"
+           id="line36" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="7.5250001"
+           y1="-39.625"
+           x2="7.5250001"
+           y2="-36.325001"
+           id="line37" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="14.075"
+           y1="-36.325001"
+           x2="14.075"
+           y2="-32.900002"
+           id="line38" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="29.075001"
+           y1="-36.325001"
+           x2="29.075001"
+           y2="-32.900002"
+           id="line39" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="42.825001"
+           y1="-36.325001"
+           x2="42.825001"
+           y2="-32.900002"
+           id="line40" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="55.575001"
+           y1="-36.325001"
+           x2="55.575001"
+           y2="-32.900002"
+           id="line41" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="8.2620001"
+           y1="-32.900002"
+           x2="8.2620001"
+           y2="-28.85"
+           id="line42" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="21.763"
+           y1="-32.900002"
+           x2="21.763"
+           y2="-28.85"
+           id="line43" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="35.388"
+           y1="-32.900002"
+           x2="35.388"
+           y2="-28.85"
+           id="line44" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="50.263"
+           y1="-32.900002"
+           x2="50.263"
+           y2="-28.85"
+           id="line45" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="41.638"
+           y1="-28.787001"
+           x2="41.638"
+           y2="-25.049999"
+           id="line46" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="28.313"
+           y1="-28.787001"
+           x2="28.313"
+           y2="-25.049999"
+           id="line47" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="13.313"
+           y1="-28.787001"
+           x2="13.313"
+           y2="-25.049999"
+           id="line48" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="54.867001"
+           y1="-28.787001"
+           x2="54.867001"
+           y2="-25.049999"
+           id="line49" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="7.125"
+           y1="-24.987"
+           x2="7.125"
+           y2="-20.85"
+           id="line50" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="20.125"
+           y1="-24.987"
+           x2="20.125"
+           y2="-20.85"
+           id="line51" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.75"
+           y1="-24.987"
+           x2="33.75"
+           y2="-20.85"
+           id="line52" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="48"
+           y1="-24.987"
+           x2="48"
+           y2="-20.85"
+           id="line53" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="43.799999"
+           y1="-20.787001"
+           x2="43.799999"
+           y2="-17.625"
+           id="line54" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="29.65"
+           y1="-20.787001"
+           x2="29.65"
+           y2="-17.625"
+           id="line55" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="14.525"
+           y1="-20.787001"
+           x2="14.525"
+           y2="-17.625"
+           id="line56" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="2.108"
+           y1="-20.787001"
+           x2="2.108"
+           y2="-17.625"
+           id="line57" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="8.4829998"
+           y1="-17.562"
+           x2="8.4829998"
+           y2="-14"
+           id="line58" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="21.733"
+           y1="-17.562"
+           x2="21.733"
+           y2="-14"
+           id="line59" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="35.358002"
+           y1="-17.562"
+           x2="35.358002"
+           y2="-14"
+           id="line60" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="50.233002"
+           y1="-17.562"
+           x2="50.233002"
+           y2="-14"
+           id="line61" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="41.882999"
+           y1="-13.95"
+           x2="41.882999"
+           y2="-10.187"
+           id="line62" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="28.007999"
+           y1="-13.95"
+           x2="28.007999"
+           y2="-10.187"
+           id="line63" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="13.458"
+           y1="-13.95"
+           x2="13.458"
+           y2="-10.187"
+           id="line64" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="55.333"
+           y1="-13.95"
+           x2="55.333"
+           y2="-10.187"
+           id="line65" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-5.8119998"
+           x2="55.724998"
+           y2="-5.8119998"
+           id="line66" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="11.896"
+           y1="-5.8379998"
+           x2="11.896"
+           y2="-2.375"
+           id="line67" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="26.333"
+           y1="-5.8379998"
+           x2="26.333"
+           y2="-2.375"
+           id="line68" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="39.958"
+           y1="-5.8379998"
+           x2="39.958"
+           y2="-2.375"
+           id="line69" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="53.333"
+           y1="-5.8379998"
+           x2="53.333"
+           y2="-2.375"
+           id="line70" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="6.171"
+           y1="-10.187"
+           x2="6.171"
+           y2="-5.8379998"
+           id="line71" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="19.171"
+           y1="-10.187"
+           x2="19.171"
+           y2="-5.8379998"
+           id="line72" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.171001"
+           y1="-10.187"
+           x2="33.171001"
+           y2="-5.8379998"
+           id="line73" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="47.733002"
+           y1="-10.187"
+           x2="47.733002"
+           y2="-5.8379998"
+           id="line74" />
+      </g>
     </pattern>
     <pattern
        inkscape:collect="always"
@@ -720,607 +645,532 @@
       <g
          id="g74-5"
          transform="translate(-1.6,55.724998)">
-		<rect
-   x="1.6"
-   y="-55.724998"
-   style="fill:none"
-   width="54.125"
-   height="54.125"
-   id="rect1-2-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-51.974998"
-   x2="55.724998"
-   y2="-51.974998"
-   id="line1-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-47.799999"
-   x2="55.724998"
-   y2="-47.799999"
-   id="line2-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-43.612"
-   x2="55.724998"
-   y2="-43.612"
-   id="line3-4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-14"
-   x2="55.786999"
-   y2="-14"
-   id="line4-9" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-10.225"
-   x2="55.724998"
-   y2="-10.225"
-   id="line5-7" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-39.594002"
-   x2="55.724998"
-   y2="-39.594002"
-   id="line6-7" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-36.312"
-   x2="55.724998"
-   y2="-36.312"
-   id="line7-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-32.887001"
-   x2="55.724998"
-   y2="-32.887001"
-   id="line8-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-28.837"
-   x2="55.724998"
-   y2="-28.837"
-   id="line9-9" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-25.037001"
-   x2="55.724998"
-   y2="-25.037001"
-   id="line10-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-20.837"
-   x2="55.786999"
-   y2="-20.837"
-   id="line11-7" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-17.612"
-   x2="55.724998"
-   y2="-17.612"
-   id="line12-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-2.437"
-   x2="55.724998"
-   y2="-2.437"
-   id="line13-6" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="7.5250001"
-   y1="-55.724998"
-   x2="7.5250001"
-   y2="-51.974998"
-   id="line14-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="20.275"
-   y1="-55.724998"
-   x2="20.275"
-   y2="-51.974998"
-   id="line15-9" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.775002"
-   y1="-55.724998"
-   x2="33.775002"
-   y2="-51.974998"
-   id="line16-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="48.150002"
-   y1="-55.724998"
-   x2="48.150002"
-   y2="-51.974998"
-   id="line17-9" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="7.5250001"
-   y1="-2.45"
-   x2="7.5250001"
-   y2="-1.6"
-   id="line18-6" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="20.275"
-   y1="-2.45"
-   x2="20.275"
-   y2="-1.6"
-   id="line19-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.775002"
-   y1="-2.45"
-   x2="33.775002"
-   y2="-1.6"
-   id="line20-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="48.150002"
-   y1="-2.45"
-   x2="48.150002"
-   y2="-1.6"
-   id="line21-8" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="14.2"
-   y1="-52.036999"
-   x2="14.2"
-   y2="-47.812"
-   id="line22-4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="29.075001"
-   y1="-52.036999"
-   x2="29.075001"
-   y2="-47.812"
-   id="line23-4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="42.700001"
-   y1="-52.036999"
-   x2="42.700001"
-   y2="-47.812"
-   id="line24-8" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="55.525002"
-   y1="-52.036999"
-   x2="55.525002"
-   y2="-47.812"
-   id="line25-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="8.6370001"
-   y1="-47.674999"
-   x2="8.6370001"
-   y2="-43.625"
-   id="line26-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="21.888"
-   y1="-47.674999"
-   x2="21.888"
-   y2="-43.625"
-   id="line27-5" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="35.450001"
-   y1="-47.674999"
-   x2="35.450001"
-   y2="-43.625"
-   id="line28-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="50.388"
-   y1="-47.674999"
-   x2="50.388"
-   y2="-43.625"
-   id="line29-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="41.763"
-   y1="-43.625"
-   x2="41.763"
-   y2="-39.625"
-   id="line30-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="28.388"
-   y1="-43.625"
-   x2="28.388"
-   y2="-39.625"
-   id="line31-5" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="13.512"
-   y1="-43.625"
-   x2="13.512"
-   y2="-39.625"
-   id="line32-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="55.013"
-   y1="-43.625"
-   x2="55.013"
-   y2="-39.625"
-   id="line33-7" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="48.150002"
-   y1="-39.625"
-   x2="48.150002"
-   y2="-36.325001"
-   id="line34-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.525002"
-   y1="-39.625"
-   x2="33.525002"
-   y2="-36.325001"
-   id="line35-8" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="20.275"
-   y1="-39.625"
-   x2="20.275"
-   y2="-36.325001"
-   id="line36-5" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="7.5250001"
-   y1="-39.625"
-   x2="7.5250001"
-   y2="-36.325001"
-   id="line37-3" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="14.075"
-   y1="-36.325001"
-   x2="14.075"
-   y2="-32.900002"
-   id="line38-7" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="29.075001"
-   y1="-36.325001"
-   x2="29.075001"
-   y2="-32.900002"
-   id="line39-9" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="42.825001"
-   y1="-36.325001"
-   x2="42.825001"
-   y2="-32.900002"
-   id="line40-6" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="55.575001"
-   y1="-36.325001"
-   x2="55.575001"
-   y2="-32.900002"
-   id="line41-3" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="8.2620001"
-   y1="-32.900002"
-   x2="8.2620001"
-   y2="-28.85"
-   id="line42-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="21.763"
-   y1="-32.900002"
-   x2="21.763"
-   y2="-28.85"
-   id="line43-5" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="35.388"
-   y1="-32.900002"
-   x2="35.388"
-   y2="-28.85"
-   id="line44-8" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="50.263"
-   y1="-32.900002"
-   x2="50.263"
-   y2="-28.85"
-   id="line45-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="41.638"
-   y1="-28.787001"
-   x2="41.638"
-   y2="-25.049999"
-   id="line46-9" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="28.313"
-   y1="-28.787001"
-   x2="28.313"
-   y2="-25.049999"
-   id="line47-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="13.313"
-   y1="-28.787001"
-   x2="13.313"
-   y2="-25.049999"
-   id="line48-4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="54.867001"
-   y1="-28.787001"
-   x2="54.867001"
-   y2="-25.049999"
-   id="line49-3" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="7.125"
-   y1="-24.987"
-   x2="7.125"
-   y2="-20.85"
-   id="line50-3" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="20.125"
-   y1="-24.987"
-   x2="20.125"
-   y2="-20.85"
-   id="line51-9" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.75"
-   y1="-24.987"
-   x2="33.75"
-   y2="-20.85"
-   id="line52-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="48"
-   y1="-24.987"
-   x2="48"
-   y2="-20.85"
-   id="line53-5" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="43.799999"
-   y1="-20.787001"
-   x2="43.799999"
-   y2="-17.625"
-   id="line54-5" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="29.65"
-   y1="-20.787001"
-   x2="29.65"
-   y2="-17.625"
-   id="line55-4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="14.525"
-   y1="-20.787001"
-   x2="14.525"
-   y2="-17.625"
-   id="line56-4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="2.108"
-   y1="-20.787001"
-   x2="2.108"
-   y2="-17.625"
-   id="line57-3" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="8.4829998"
-   y1="-17.562"
-   x2="8.4829998"
-   y2="-14"
-   id="line58-8" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="21.733"
-   y1="-17.562"
-   x2="21.733"
-   y2="-14"
-   id="line59-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="35.358002"
-   y1="-17.562"
-   x2="35.358002"
-   y2="-14"
-   id="line60-2" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="50.233002"
-   y1="-17.562"
-   x2="50.233002"
-   y2="-14"
-   id="line61-6" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="41.882999"
-   y1="-13.95"
-   x2="41.882999"
-   y2="-10.187"
-   id="line62-4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="28.007999"
-   y1="-13.95"
-   x2="28.007999"
-   y2="-10.187"
-   id="line63-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="13.458"
-   y1="-13.95"
-   x2="13.458"
-   y2="-10.187"
-   id="line64-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="55.333"
-   y1="-13.95"
-   x2="55.333"
-   y2="-10.187"
-   id="line65-0" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="1.6"
-   y1="-5.8119998"
-   x2="55.724998"
-   y2="-5.8119998"
-   id="line66-8" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="11.896"
-   y1="-5.8379998"
-   x2="11.896"
-   y2="-2.375"
-   id="line67-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="26.333"
-   y1="-5.8379998"
-   x2="26.333"
-   y2="-2.375"
-   id="line68-7" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="39.958"
-   y1="-5.8379998"
-   x2="39.958"
-   y2="-2.375"
-   id="line69-6" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="53.333"
-   y1="-5.8379998"
-   x2="53.333"
-   y2="-2.375"
-   id="line70-7" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="6.171"
-   y1="-10.187"
-   x2="6.171"
-   y2="-5.8379998"
-   id="line71-1" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="19.171"
-   y1="-10.187"
-   x2="19.171"
-   y2="-5.8379998"
-   id="line72-4" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="33.171001"
-   y1="-10.187"
-   x2="33.171001"
-   y2="-5.8379998"
-   id="line73-8" />
-
-		<line
-   style="fill:none;stroke:#000000;stroke-width:0.3"
-   x1="47.733002"
-   y1="-10.187"
-   x2="47.733002"
-   y2="-5.8379998"
-   id="line74-1" />
-
-	</g>
+        <rect
+           x="1.6"
+           y="-55.724998"
+           style="fill:none"
+           width="54.125"
+           height="54.125"
+           id="rect1-2-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-51.974998"
+           x2="55.724998"
+           y2="-51.974998"
+           id="line1-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-47.799999"
+           x2="55.724998"
+           y2="-47.799999"
+           id="line2-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-43.612"
+           x2="55.724998"
+           y2="-43.612"
+           id="line3-4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-14"
+           x2="55.786999"
+           y2="-14"
+           id="line4-9" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-10.225"
+           x2="55.724998"
+           y2="-10.225"
+           id="line5-7" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-39.594002"
+           x2="55.724998"
+           y2="-39.594002"
+           id="line6-7" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-36.312"
+           x2="55.724998"
+           y2="-36.312"
+           id="line7-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-32.887001"
+           x2="55.724998"
+           y2="-32.887001"
+           id="line8-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-28.837"
+           x2="55.724998"
+           y2="-28.837"
+           id="line9-9" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-25.037001"
+           x2="55.724998"
+           y2="-25.037001"
+           id="line10-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-20.837"
+           x2="55.786999"
+           y2="-20.837"
+           id="line11-7" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-17.612"
+           x2="55.724998"
+           y2="-17.612"
+           id="line12-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-2.437"
+           x2="55.724998"
+           y2="-2.437"
+           id="line13-6" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="7.5250001"
+           y1="-55.724998"
+           x2="7.5250001"
+           y2="-51.974998"
+           id="line14-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="20.275"
+           y1="-55.724998"
+           x2="20.275"
+           y2="-51.974998"
+           id="line15-9" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.775002"
+           y1="-55.724998"
+           x2="33.775002"
+           y2="-51.974998"
+           id="line16-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="48.150002"
+           y1="-55.724998"
+           x2="48.150002"
+           y2="-51.974998"
+           id="line17-9" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="7.5250001"
+           y1="-2.45"
+           x2="7.5250001"
+           y2="-1.6"
+           id="line18-6" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="20.275"
+           y1="-2.45"
+           x2="20.275"
+           y2="-1.6"
+           id="line19-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.775002"
+           y1="-2.45"
+           x2="33.775002"
+           y2="-1.6"
+           id="line20-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="48.150002"
+           y1="-2.45"
+           x2="48.150002"
+           y2="-1.6"
+           id="line21-8" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="14.2"
+           y1="-52.036999"
+           x2="14.2"
+           y2="-47.812"
+           id="line22-4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="29.075001"
+           y1="-52.036999"
+           x2="29.075001"
+           y2="-47.812"
+           id="line23-4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="42.700001"
+           y1="-52.036999"
+           x2="42.700001"
+           y2="-47.812"
+           id="line24-8" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="55.525002"
+           y1="-52.036999"
+           x2="55.525002"
+           y2="-47.812"
+           id="line25-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="8.6370001"
+           y1="-47.674999"
+           x2="8.6370001"
+           y2="-43.625"
+           id="line26-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="21.888"
+           y1="-47.674999"
+           x2="21.888"
+           y2="-43.625"
+           id="line27-5" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="35.450001"
+           y1="-47.674999"
+           x2="35.450001"
+           y2="-43.625"
+           id="line28-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="50.388"
+           y1="-47.674999"
+           x2="50.388"
+           y2="-43.625"
+           id="line29-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="41.763"
+           y1="-43.625"
+           x2="41.763"
+           y2="-39.625"
+           id="line30-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="28.388"
+           y1="-43.625"
+           x2="28.388"
+           y2="-39.625"
+           id="line31-5" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="13.512"
+           y1="-43.625"
+           x2="13.512"
+           y2="-39.625"
+           id="line32-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="55.013"
+           y1="-43.625"
+           x2="55.013"
+           y2="-39.625"
+           id="line33-7" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="48.150002"
+           y1="-39.625"
+           x2="48.150002"
+           y2="-36.325001"
+           id="line34-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.525002"
+           y1="-39.625"
+           x2="33.525002"
+           y2="-36.325001"
+           id="line35-8" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="20.275"
+           y1="-39.625"
+           x2="20.275"
+           y2="-36.325001"
+           id="line36-5" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="7.5250001"
+           y1="-39.625"
+           x2="7.5250001"
+           y2="-36.325001"
+           id="line37-3" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="14.075"
+           y1="-36.325001"
+           x2="14.075"
+           y2="-32.900002"
+           id="line38-7" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="29.075001"
+           y1="-36.325001"
+           x2="29.075001"
+           y2="-32.900002"
+           id="line39-9" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="42.825001"
+           y1="-36.325001"
+           x2="42.825001"
+           y2="-32.900002"
+           id="line40-6" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="55.575001"
+           y1="-36.325001"
+           x2="55.575001"
+           y2="-32.900002"
+           id="line41-3" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="8.2620001"
+           y1="-32.900002"
+           x2="8.2620001"
+           y2="-28.85"
+           id="line42-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="21.763"
+           y1="-32.900002"
+           x2="21.763"
+           y2="-28.85"
+           id="line43-5" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="35.388"
+           y1="-32.900002"
+           x2="35.388"
+           y2="-28.85"
+           id="line44-8" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="50.263"
+           y1="-32.900002"
+           x2="50.263"
+           y2="-28.85"
+           id="line45-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="41.638"
+           y1="-28.787001"
+           x2="41.638"
+           y2="-25.049999"
+           id="line46-9" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="28.313"
+           y1="-28.787001"
+           x2="28.313"
+           y2="-25.049999"
+           id="line47-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="13.313"
+           y1="-28.787001"
+           x2="13.313"
+           y2="-25.049999"
+           id="line48-4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="54.867001"
+           y1="-28.787001"
+           x2="54.867001"
+           y2="-25.049999"
+           id="line49-3" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="7.125"
+           y1="-24.987"
+           x2="7.125"
+           y2="-20.85"
+           id="line50-3" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="20.125"
+           y1="-24.987"
+           x2="20.125"
+           y2="-20.85"
+           id="line51-9" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.75"
+           y1="-24.987"
+           x2="33.75"
+           y2="-20.85"
+           id="line52-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="48"
+           y1="-24.987"
+           x2="48"
+           y2="-20.85"
+           id="line53-5" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="43.799999"
+           y1="-20.787001"
+           x2="43.799999"
+           y2="-17.625"
+           id="line54-5" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="29.65"
+           y1="-20.787001"
+           x2="29.65"
+           y2="-17.625"
+           id="line55-4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="14.525"
+           y1="-20.787001"
+           x2="14.525"
+           y2="-17.625"
+           id="line56-4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="2.108"
+           y1="-20.787001"
+           x2="2.108"
+           y2="-17.625"
+           id="line57-3" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="8.4829998"
+           y1="-17.562"
+           x2="8.4829998"
+           y2="-14"
+           id="line58-8" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="21.733"
+           y1="-17.562"
+           x2="21.733"
+           y2="-14"
+           id="line59-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="35.358002"
+           y1="-17.562"
+           x2="35.358002"
+           y2="-14"
+           id="line60-2" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="50.233002"
+           y1="-17.562"
+           x2="50.233002"
+           y2="-14"
+           id="line61-6" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="41.882999"
+           y1="-13.95"
+           x2="41.882999"
+           y2="-10.187"
+           id="line62-4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="28.007999"
+           y1="-13.95"
+           x2="28.007999"
+           y2="-10.187"
+           id="line63-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="13.458"
+           y1="-13.95"
+           x2="13.458"
+           y2="-10.187"
+           id="line64-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="55.333"
+           y1="-13.95"
+           x2="55.333"
+           y2="-10.187"
+           id="line65-0" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="1.6"
+           y1="-5.8119998"
+           x2="55.724998"
+           y2="-5.8119998"
+           id="line66-8" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="11.896"
+           y1="-5.8379998"
+           x2="11.896"
+           y2="-2.375"
+           id="line67-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="26.333"
+           y1="-5.8379998"
+           x2="26.333"
+           y2="-2.375"
+           id="line68-7" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="39.958"
+           y1="-5.8379998"
+           x2="39.958"
+           y2="-2.375"
+           id="line69-6" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="53.333"
+           y1="-5.8379998"
+           x2="53.333"
+           y2="-2.375"
+           id="line70-7" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="6.171"
+           y1="-10.187"
+           x2="6.171"
+           y2="-5.8379998"
+           id="line71-1" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="19.171"
+           y1="-10.187"
+           x2="19.171"
+           y2="-5.8379998"
+           id="line72-4" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="33.171001"
+           y1="-10.187"
+           x2="33.171001"
+           y2="-5.8379998"
+           id="line73-8" />
+        <line
+           style="fill:none;stroke:#000000;stroke-width:0.3"
+           x1="47.733002"
+           y1="-10.187"
+           x2="47.733002"
+           y2="-5.8379998"
+           id="line74-1" />
+      </g>
     </pattern>
     <marker
        style="overflow:visible"
@@ -1622,8 +1472,8 @@
      transform="translate(-54.70597,-9.2808014)">
     <rect
        style="fill:url(#pattern191);stroke:none;stroke-width:0.264583"
-       width="19.461885"
-       height="25.516081"
+       width="17.816153"
+       height="23.358395"
        x="77.024597"
        y="21.378441"
        id="rect190"
@@ -1781,5 +1631,20 @@
    id="tspan7">2</tspan>CO<tspan
    style="font-size:65%;baseline-shift:sub;fill:#000000"
    id="tspan6-7-8">3</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12.7px;line-height:0;font-family:Sans;-inkscape-font-specification:'Sans, Normal';display:inline;fill:#ddded9;fill-opacity:1;stroke-width:1.41111;stroke-linejoin:bevel"
+       x="36.17065"
+       y="33.573418"
+       id="text5-0-7-8"><tspan
+         id="tspan5-8-6-0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.23333px;line-height:1;font-family:Sans;-inkscape-font-specification:'Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;stroke-width:1.41111"
+         x="36.17065"
+         y="33.573418"
+         sodipodi:role="line">HCO<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan2">3</tspan><tspan
+   style="font-size:65%;baseline-shift:super"
+   id="tspan3">–</tspan></tspan></text>
   </g>
 </svg>
